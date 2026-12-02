@@ -8,6 +8,7 @@ document.addEventListener("DOMContentLoaded", function(event) {
   cmd.placeholder = "Type JavaScript and hit Enter!";
   var ptr = 0;
   var arr = [];
+  alert(1);
 
   function run(){
     var script = cmd.value;
